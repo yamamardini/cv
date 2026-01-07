@@ -1,0 +1,379 @@
+/* Reset بسيط */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* أنيميشن التبديل */
+* {
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+body {
+    font-family: 'Almarai', 'Inter', sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    padding: 20px;
+    background-color: #f5f7fa;
+}
+
+body.light-mode {
+    background-color: #f5f7fa;
+    color: #2d3748;
+}
+
+body.dark-mode {
+    background-color: #1a202c;
+    color: #e2e8f0;
+}
+
+/* أزرار التحكم */
+.control-buttons {
+    position: fixed;
+    top: 20px;
+    left: 20px;
+    right: 20px;
+    display: flex;
+    justify-content: space-between;
+    z-index: 100;
+}
+
+.control-btn {
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: #4a5568;
+    color: white;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.1rem;
+    transition: all 0.2s ease;
+}
+
+.control-btn:hover {
+    transform: scale(1.1);
+    background: #2d3748;
+}
+
+.dark-mode .control-btn {
+    background: #718096;
+}
+
+.dark-mode .control-btn:hover {
+    background: #4a5568;
+}
+
+/* صفحة A4 */
+.a4-page {
+    max-width: 800px;
+    margin: 60px auto 20px;
+    background: white;
+    padding: 40px;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.1);
+    border-radius: 2px;
+}
+
+.dark-mode .a4-page {
+    background: #2d3748;
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+}
+
+/* البيانات الشخصية */
+.personal-info {
+    text-align: center;
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e2e8f0;
+}
+
+.dark-mode .personal-info {
+    border-bottom-color: #4a5568;
+}
+
+.name {
+    font-size: 2.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+    color: #2b6cb0;
+}
+
+.dark-mode .name {
+    color: #63b3ed;
+}
+
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 15px;
+}
+
+.contact-info p {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.95rem;
+    color: #4a5568;
+}
+
+.dark-mode .contact-info p {
+    color: #a0aec0;
+}
+
+.contact-info i {
+    color: #4299e1;
+}
+
+.dark-mode .contact-info i {
+    color: #63b3ed;
+}
+
+/* الأقسام */
+.section {
+    margin-bottom: 25px;
+}
+
+.section-title {
+    font-size: 1.4rem;
+    font-weight: 600;
+    color: #2b6cb0;
+    margin-bottom: 12px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.dark-mode .section-title {
+    color: #63b3ed;
+    border-bottom-color: #4a5568;
+}
+
+.content {
+    padding: 0 10px;
+}
+
+/* النصوص حسب اللغة */
+.ar-text, .en-text {
+    display: block;
+}
+
+body[dir="rtl"] .en-text,
+body[dir="ltr"] .ar-text {
+    display: none;
+}
+
+/* المشاريع */
+.project {
+    margin-bottom: 25px;
+    padding: 18px;
+    background: #f7fafc;
+    border-radius: 8px;
+    border-right: 4px solid #4299e1;
+}
+
+.dark-mode .project {
+    background: #2d3748;
+    border-right-color: #63b3ed;
+}
+
+.project-title {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #2d3748;
+}
+
+.dark-mode .project-title {
+    color: #e2e8f0;
+}
+
+.project-details {
+    margin-bottom: 15px;
+}
+
+.project-desc {
+    color: #4a5568;
+    margin-bottom: 8px;
+    font-size: 0.95rem;
+    line-height: 1.5;
+}
+
+.dark-mode .project-desc {
+    color: #a0aec0;
+}
+
+.project-desc strong {
+    color: #2b6cb0;
+    font-weight: 600;
+}
+
+.dark-mode .project-desc strong {
+    color: #63b3ed;
+}
+
+.project-links {
+    margin-top: 12px;
+}
+
+.project-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #4299e1;
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.project-link:hover {
+    text-decoration: underline;
+}
+
+.dark-mode .project-link {
+    color: #63b3ed;
+}
+
+/* المهارات */
+.skills-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.skill-category h4 {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #2d3748;
+}
+
+.dark-mode .skill-category h4 {
+    color: #e2e8f0;
+}
+
+.skill-list {
+    list-style: none;
+}
+
+.skill-list li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 8px;
+    color: #4a5568;
+}
+
+.dark-mode .skill-list li {
+    color: #a0aec0;
+}
+
+.skill-list i {
+    color: #48bb78;
+    font-size: 0.9rem;
+}
+
+/* نص المحتوى */
+.content p {
+    margin-bottom: 12px;
+    line-height: 1.6;
+    color: #4a5568;
+}
+
+.dark-mode .content p {
+    color: #a0aec0;
+}
+
+/* تصميم متجاوب */
+@media (max-width: 850px) {
+    .a4-page {
+        margin: 60px 10px 20px;
+        padding: 30px 20px;
+    }
+    
+    .name {
+        font-size: 2rem;
+    }
+    
+    .contact-info {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+    
+    .skills-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .a4-page {
+        padding: 20px 15px;
+    }
+    
+    .name {
+        font-size: 1.7rem;
+    }
+    
+    .control-buttons {
+        top: 10px;
+        left: 10px;
+        right: 10px;
+    }
+    
+    .project-desc {
+        font-size: 0.9rem;
+    }
+}
+
+/* تأثيرات بسيطة */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.a4-page {
+    animation: fadeIn 0.5s ease-out;
+}
+
+.section {
+    animation: fadeIn 0.5s ease-out;
+    animation-fill-mode: both;
+}
+
+.section:nth-child(1) { animation-delay: 0.1s; }
+.section:nth-child(2) { animation-delay: 0.2s; }
+.section:nth-child(3) { animation-delay: 0.3s; }
+.section:nth-child(4) { animation-delay: 0.4s; }
+.section:nth-child(5) { animation-delay: 0.5s; }
+
+/* تأثير للروابط */
+.project-link i {
+    transition: transform 0.2s ease;
+}
+
+.project-link:hover i {
+    transform: translateX(3px);
+}
+
+body[dir="rtl"] .project-link:hover i {
+    transform: translateX(-3px);
+}
+
+/* تنسيق إضافي للنصوص الطويلة */
+.project-desc:last-child {
+    margin-bottom: 0;
+}
+
+.content > p:last-child {
+    margin-bottom: 0;
+}

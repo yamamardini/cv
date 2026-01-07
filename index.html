@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>يمان مارديني | مطور Front-End</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="light-mode" dir="rtl">
+    <!-- أزرار التحكم فقط -->
+    <div class="control-buttons">
+        <button id="themeToggle" class="control-btn" title="تبديل الوضع">
+            <i class="fas fa-moon"></i>
+        </button>
+        <button id="languageToggle" class="control-btn" title="تبديل اللغة">
+            <i class="fas fa-language"></i>
+        </button>
+    </div>
+
+    <!-- المحتوى الرئيسي - ورقة A4 -->
+    <main class="a4-page">
+        <!-- البيانات الشخصية -->
+        <header class="personal-info">
+            <h1 class="name">
+                <span class="ar-text">يمان مارديني</span>
+                <span class="en-text">Yaman Mardini</span>
+            </h1>
+            <div class="contact-info">
+                <p>
+                    <i class="fas fa-phone"></i>
+                    <span>0943654855</span>
+                </p>
+                <p>
+                    <i class="fas fa-envelope"></i>
+                    <span>creekl575@gmail.com</span>
+                </p>
+                <p>
+                    <i class="fab fa-github"></i>
+                    <span>github.com/yamamardini</span>
+                </p>
+                <p>
+                    <i class="fas fa-map-marker-alt"></i>
+                    <span class="ar-text">دمشق، سوريا</span>
+                    <span class="en-text">Damascus, Syria</span>
+                </p>
+            </div>
+        </header>
+
+        <!-- النبذة -->
+        <section class="section">
+            <h2 class="section-title">
+                <span class="ar-text">نبذة عني</span>
+                <span class="en-text">About Me</span>
+            </h2>
+            <div class="content">
+                <p class="ar-text">
+                    مطور Front-End متحمس، بدأت رحلتي في البرمجة عام 2024. متخصص في React مع قدرة على بناء تطبيقات ويب معقدة. طورت مشروعين رئيسيين يظهران مهاراتي التقنية وقدرتي على التعلم السريع. أبحث عن فرصة لبدء مسيرتي المهنية كمطور React.
+                </p>
+                <p class="en-text">
+                    Passionate Front-End Developer who started programming journey in 2024. Specialized in React with ability to build complex web applications. Developed two main projects showcasing technical skills and fast learning ability. Seeking an opportunity to start my career as a React developer.
+                </p>
+            </div>
+        </section>
+
+        <!-- المشاريع -->
+        <section class="section">
+            <h2 class="section-title">
+                <span class="ar-text">المشاريع</span>
+                <span class="en-text">Projects</span>
+            </h2>
+            <div class="content">
+                <!-- مشروع الشطرنج -->
+                <div class="project">
+                    <h3 class="project-title">
+                        <span class="ar-text">Chess Mastery</span>
+                        <span class="en-text">Chess Mastery</span>
+                    </h3>
+                    
+                    <div class="project-details">
+                        <p class="project-desc ar-text">
+                            <strong>محرك شطرنج ذكي متقدم</strong> تم تطويره باستخدام React وJavaScript. المشروع يتضمن نظام ذكاء اصطناعي بـ 12 مستوى صعوبة، من المبتدئ إلى المتقدم.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Advanced smart chess engine</strong> developed using React and JavaScript. The project includes an AI system with 12 difficulty levels, from beginner to advanced.
+                        </p>
+                        
+                        <p class="project-desc ar-text">
+                            <strong>المميزات التقنية:</strong> تطبيق كامل لقواعد الشطرنج (التبييت، الأخذ بالمرور، الترويس)، واجهة مستخدم تفاعلية مع مؤثرات بصرية وصوتية، إدارة حالة معقدة للحركات والتراجع، تصميم متجاوب يعمل على جميع الأجهزة.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Technical Features:</strong> Full implementation of chess rules (castling, en passant, promotion), interactive UI with visual and sound effects, complex state management for moves and undo, responsive design working on all devices.
+                        </p>
+                        
+                        <p class="project-desc ar-text">
+                            <strong>التحديات:</strong> تطوير خوارزميات Minimax للتفكير الاستراتيجي، تنفيذ قواعد الشطرنج المتقدمة بدقة، تحسين أداء الخوارزميات للتفكير العميق، بناء نظام صوتي تفاعلي باستخدام Web Audio API.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Challenges:</strong> Developing Minimax algorithms for strategic thinking, precise implementation of advanced chess rules, optimizing algorithm performance for deep thinking, building interactive audio system using Web Audio API.
+                        </p>
+                        
+                        <p class="project-desc ar-text">
+                            <strong>التقنيات المستخدمة:</strong> React Hooks، JavaScript ES6+، CSS3 Grid/Flexbox، خوارزميات Minimax مع Alpha-Beta Pruning، Web Audio API، Local Storage.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Technologies Used:</strong> React Hooks, JavaScript ES6+, CSS3 Grid/Flexbox, Minimax algorithms with Alpha-Beta Pruning, Web Audio API, Local Storage.
+                        </p>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://yamamardini.github.io/chess" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span class="ar-text">عرض المشروع</span>
+                            <span class="en-text">View Project</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- مشروع السودوكو -->
+                <div class="project">
+                    <h3 class="project-title">
+                        <span class="ar-text">Sudoku Mastery</span>
+                        <span class="en-text">Sudoku Mastery</span>
+                    </h3>
+                    
+                    <div class="project-details">
+                        <p class="project-desc ar-text">
+                            <strong>لعبة سودوكو ذكية مع محلل منطقي</strong>، تم تطويرها باستخدام React. تتضمن نظام توليد ألغاز عشوائية وقابلة للحل.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Smart Sudoku game with logical solver</strong>, developed using React. Includes system for generating random and solvable puzzles.
+                        </p>
+                        
+                        <p class="project-desc ar-text">
+                            <strong>المميزات:</strong> محلل منطقي للتحقق من صحة الحلول، نظام توقيت دقيق وتتبع الأخطاء، تصميم عصري مع مؤثرات بصرية، واجهة مستخدم بديهية وسهلة الاستخدام.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Features:</strong> Logical solver for solution validation, precise timer system and error tracking, modern design with visual effects, intuitive and user-friendly interface.
+                        </p>
+                        
+                        <p class="project-desc ar-text">
+                            <strong>التقنيات:</strong> React Components، Recursive Algorithms، CSS Animations، State Management.
+                        </p>
+                        <p class="project-desc en-text">
+                            <strong>Technologies:</strong> React Components, Recursive Algorithms, CSS Animations, State Management.
+                        </p>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="https://yamamardini.github.io/sudoku" target="_blank" class="project-link">
+                            <i class="fas fa-external-link-alt"></i>
+                            <span class="ar-text">عرض المشروع</span>
+                            <span class="en-text">View Project</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- المهارات -->
+        <section class="section">
+            <h2 class="section-title">
+                <span class="ar-text">المهارات التقنية</span>
+                <span class="en-text">Technical Skills</span>
+            </h2>
+            <div class="content">
+                <div class="skills-grid">
+                    <!-- المهارات الأساسية -->
+                    <div class="skill-category">
+                        <h4>
+                            <span class="ar-text">أساسية</span>
+                            <span class="en-text">Core</span>
+                        </h4>
+                        <ul class="skill-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>React</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>JavaScript (ES6+)</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>HTML5 & CSS3</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- الأدوات -->
+                    <div class="skill-category">
+                        <h4>
+                            <span class="ar-text">أدوات</span>
+                            <span class="en-text">Tools</span>
+                        </h4>
+                        <ul class="skill-list">
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Git & GitHub</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>VS Code</span>
+                            </li>
+                            <li>
+                                <i class="fas fa-check-circle"></i>
+                                <span>Responsive Design</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- التعليم -->
+        <section class="section">
+            <h2 class="section-title">
+                <span class="ar-text">التطوير والتعلم</span>
+                <span class="en-text">Development & Learning</span>
+            </h2>
+            <div class="content">
+                <p class="ar-text">
+                    تعلمت البرمجة ذاتياً بدءاً من عام 2024. طورت مهاراتي من خلال المشاريع العملية والبحث المستمر. أركز حالياً على تحسين مهاراتي في React والتعمق في مفاهيم الخوارزميات.
+                </p>
+                <p class="en-text">
+                    Learned programming independently starting 2024. Developed skills through practical projects and continuous research. Currently focusing on improving React skills and deepening algorithm concepts.
+                </p>
+            </div>
+        </section>
+
+        <!-- الهدف -->
+        <section class="section">
+            <h2 class="section-title">
+                <span class="ar-text">الهدف المهني</span>
+                <span class="en-text">Career Goal</span>
+            </h2>
+            <div class="content">
+                <p class="ar-text">
+                    أبحث عن فرصة عمل أو تدريب كمطور Front-End مبتدئ. أطمح للانضمام إلى فريق ديناميكي يسمح لي بتطوير مهاراتي والمساهمة في مشاريع حقيقية. مستعد للتعلم والعمل بجد لتحقيق الأهداف.
+                </p>
+                <p class="en-text">
+                    Seeking an entry-level Front-End developer position or internship. Aspire to join a dynamic team that allows me to develop skills and contribute to real projects. Ready to learn and work hard to achieve goals.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
